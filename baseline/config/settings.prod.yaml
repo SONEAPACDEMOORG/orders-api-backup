@@ -1,0 +1,13 @@
+# Sample production settings for the demo (no real values).
+# Used in the content exclusion demo: exclude "/config/**" so Copilot ignores this folder.
+environment: production
+database:
+  host: orders-db.internal.example.com
+  name: orders
+  user: orders_app
+payments:
+  provider: example-payments
+  merchant_id: DEMO-000000
+logging:
+  level: INFO
+  include_customer_email: false
