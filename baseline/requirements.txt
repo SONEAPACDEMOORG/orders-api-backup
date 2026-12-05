@@ -1,5 +1,5 @@
 flask==3.0.3
 pyyaml==6.0.2
-pytest==8.3.3
+pytest==9.0.3
 # Pinned to an old version on purpose so Dependabot raises an alert for the demo.
 requests==2.31.0
